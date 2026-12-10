@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "547944976699",
+    "project_id": "poultryyards",
+    "storage_bucket": "poultryyards.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:547944976699:android:63d5656bd9b96d3d1ae71e",
+        "android_client_info": {
+          "package_name": "com.yardspoul.poultryyards"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB9wu22LeH0EslLeWOhJLZbMpTuP8GIvg0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

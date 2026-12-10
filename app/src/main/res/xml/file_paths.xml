@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- The camera photos the in-app browser's file chooser saves to filesDir/images. -->
+    <files-path
+        name="app_images"
+        path="images/" />
+</paths>

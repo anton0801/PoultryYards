@@ -1,0 +1,10 @@
+project_id = "gjtfutruruspkfkibrcc"
+
+[functions.event]
+verify_jwt = true
+
+[functions.postback]
+verify_jwt = false
+
+[functions.send-pushes]
+verify_jwt = false

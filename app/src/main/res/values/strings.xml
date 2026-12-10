@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Poultry Yards</string>
+    <string name="default_notification_channel_id">push_default</string>
+</resources>

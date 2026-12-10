@@ -1,0 +1,25 @@
+workflows:
+  android_release:
+    name: Android release workflow
+    environment:
+      android_signing:
+        - poultry_yards_key
+      vars:
+        PACKAGE_NAME: "com.yardspoul.poultryyards"
+        CODENAME_SIGNING_ENABLED: "true"
+    scripts:
+      - name: Force JVM memory settings
+        script: |
+          export GRADLE_OPTS="-Xmx6g -XX:MaxMetaspaceSize=1g -Dfile.encoding=UTF-8"
+          echo "Using GRADLE_OPTS=$GRADLE_OPTS"
+      - name: Set Android SDK location
+        script: |
+          echo "sdk.dir=$ANDROID_SDK_ROOT" > "$CM_BUILD_DIR/local.properties"
+      - name: Give gradlew execute permission
+        script: |
+          chmod +x ./gradlew
+      - name: Build Android Release
+        script: |
+          ./gradlew bundleRelease
+    artifacts:
+      - app/build/outputs/**/*.aab
